@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="./assets/mohak-jaiswal.webp" width="900" alt="Mohak Jaiswal" />
+  <img src="./mohak-jaiswal.webp" width="900" alt="Mohak Jaiswal" />
 </h1>
 
 <p align="center"><strong>Full-stack engineer · AI systems &amp; payments</strong></p>
